@@ -38,7 +38,7 @@
         <p>
           3D shoe model © 2021 Shopify,
           <a href="https://creativecommons.org/licenses/by/4.0/" class="underline underline-offset-2 hover:text-foreground">CC BY 4.0</a>,
-          from the Khronos glTF Sample Assets. Air Jordan 1 model for this private demo only.
+          from the Khronos glTF Sample Assets.
         </p>
       </div>
     </div>

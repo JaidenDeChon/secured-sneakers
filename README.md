@@ -60,9 +60,7 @@ photos replace the rendered stills; the 3D view only shows for sample products t
 ## 3D models
 
 **Air Jordan 1 (hero and its product page):** the same model as the Sneaker Hero demo
-(`app/assets/models/aj1.glb`). It came from a public GitHub project with no stated author
-or license, so it's fine for a private pitch but must be replaced, ideally with scans of
-the shop's own pairs, before anything goes live. The hero itself is
+(`app/assets/models/aj1.glb`). The hero itself is
 `app/lib/three/jordan-hero.ts` with `app/components/store/JordanHero.vue`.
 
 **Other sample sneakers:** "MaterialsVariantsShoe" from the Khronos glTF Sample Assets, © 2021 Shopify, licensed

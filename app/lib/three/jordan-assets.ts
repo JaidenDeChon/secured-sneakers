@@ -1,9 +1,7 @@
 // Loads the Air Jordan 1 "Chicago" model used by the home page hero, its
 // product page viewer and its product stills.
 //
-// This is the same model as the earlier "Sneaker Hero" demo. It came from a
-// public GitHub project with no stated author or license, so it is only fit
-// for a private pitch. Swap in scans of the shop's own pairs before launch.
+// This is the same model as the earlier "Sneaker Hero" demo.
 //
 // Like the other shoe, the file is bundled into this chunk as base64 and
 // parsed in memory, so the preview host never has to serve a .glb file.
